@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigation Menu - Lab 02</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f5f7fa;
+        }
+        header {
+            background-color: #004aad;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        nav {
+            background-color: #003580;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 12px 0;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        section {
+            padding: 40px;
+            max-width: 800px;
+            margin: auto;
+        }
+        h2 {
+            color: #004aad;
+        }
+        footer {
+            background-color: #004aad;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+    <h1>My Web Technologies Portfolio</h1>
+    <p>CS 224L – University of Engineering & Technology, Peshawar</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="profile.html">Profile</a>
+    <a href="schedule.html">Schedule</a>
+    <a href="registration.html">Registration</a>
+    <a href="#">Navigation</a>
+  </nav>
+    <!-- ===== Page Sections ===== -->
+    <section id="home">
+        <h2>Home</h2>
+        <p>Welcome to the Web Technologies Lab! This page demonstrates internal and external links using a semantic navigation menu.</p>
+    </section>
+
+    <section id="about">
+        <h2>About</h2>
+        <p>This course introduces HTML, CSS, and GitHub Pages for building and deploying modern static websites.</p>
+    </section>
+
+    <section id="courses">
+        <h2>Courses</h2>
+        <ul>
+            <li><a href="profile.html">Profile Page</a></li>
+            <li><a href="schedule.html">Course Schedule</a></li>
+            <li><a href="registration.html">Registration Form</a></li>
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>You can contact your instructor via <a href="mailto:instructor@example.com">Email</a> or visit the <a href="https://www.uetpeshawar.edu.pk" target="_blank">UET website</a> for more details.</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 University of Engineering & Technology, Peshawar</p>
+    </footer>
+
+</body>
+</html>

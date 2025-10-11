@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lab 02 - HTML Basics for Web Technologies">
+    <meta name="author" content="Your Name">
+    <title>Lab 02 - HTML Basics</title>
+</head>
+<body>
+
+    <!--Exercise 1: Basic HTML Document -->
+    <h1>Lab 02 - HTML Basics</h1>
+    <p>This document demonstrates the basic structure of an HTML page along with headings, text formatting, and hyperlinks.</p>
+    <hr>
+
+    <!--Exercise 2: Working with Text Elements -->
+    <h2>Headings Hierarchy Example</h2>
+    <h1>Main Heading (h1)</h1>
+    <h2>Subheading (h2)</h2>
+    <h3>Section Heading (h3)</h3>
+    <h4>Subsection Heading (h4)</h4>
+    <h5>Minor Heading (h5)</h5>
+    <h6>Smallest Heading (h6)</h6>
+
+    <hr>
+
+    <h2>Text Formatting Examples</h2>
+    <p>
+        HTML is the <strong>standard markup language</strong> used to create web pages.
+        It allows developers to <em>structure content</em> and define how elements appear on the page.
+    </p>
+    <p>
+        You can <mark>highlight important information</mark> and use the 
+        <small>small tag for fine print text</small>.
+    </p>
+    <p>
+        Here is an example of a line break:<br>
+        First Line<br>
+        Second Line
+    </p>
+
+    <hr>
+
+    <!-- Exercise 3: Creating Hyperlinks -->
+    <h2>Links and Navigation</h2>
+
+    <h3>1. Absolute Links (External Websites)</h3>
+    <p>
+        Visit <a href="https://www.google.com" target="_blank">Google</a> or
+        <a href="https://www.wikipedia.org" target="_blank">Wikipedia</a> for more information.
+    </p>
+
+    <h3>2. Relative Links (Other Pages)</h3>
+    <p>
+        Go to your <a href="profile.html">Profile Page</a> or view your <a href="schedule.html">Course Schedule</a>.
+    </p>
+
+    <h3>3. Email and Telephone Links</h3>
+    <p>
+        Contact me via <a href="mailto:muhammadsaleh79777@gmail.com">Email</a> or call me at 
+        <a href="tel:+923165808946">+92 316 5808946</a>.
+    </p>
+
+    <h3>4. Anchor Links (Same Page)</h3>
+    <p>
+        Jump to <a href="#top">Top of Page</a> or <a href="#bottom">Bottom of Page</a>.
+    </p>
+
+    <p id="bottom"><em>You have reached the bottom of the page.</em></p>
+    <hr>
+
+<!-- ===== Exercise 4: Working with Images ===== -->
+<h2>Working with Images</h2>
+
+<h3>1. Adding an Image</h3>
+<p>
+    Below is a sample image added using the <code>&lt;img&gt;</code> tag:
+</p>
+<img src="./pictures/image.png" alt="UET Peshawar Main Building" width="400" height="250">
+
+<h3>2. Accessibility with Alt Text</h3>
+<p>
+    The <strong>alt</strong> attribute provides a text description of the image for screen readers or when the image fails to load.
+</p>
+<img src="images/cs-lab.jpg" alt="Computer Science Lab with students working on computers" width="400" height="250">
+
+<h3>3. Creating Image Links</h3>
+<p>
+    Click the image below to visit the UET Peshawar website:
+</p>
+<a href="https://www.uetpeshawar.edu.pk" target="_blank">
+    <img src="./pictures/image.png" alt="UET Peshawar Logo" width="150" height="150">
+</a>
+
+<h3>4. Experimenting with Width and Height</h3>
+<p>
+    You can control the display size of an image using <code>width</code> and <code>height</code> attributes.
+</p>
+<p>
+    Original size:<br>
+    <img src="./pictures/image.png" alt="Original sample image" width="300" height="200">
+</p>
+<p>
+    Resized version:<br>
+    <img src="./pictures/image.png" alt="Resized sample image" width="150" height="100">
+</p>
+
+</body>
+</html>
